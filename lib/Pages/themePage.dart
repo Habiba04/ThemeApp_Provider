@@ -65,7 +65,7 @@ class Themepage extends StatelessWidget {
                     ),
                   ),
                 ),
-                SizedBox(height: 30),
+                SizedBox(height: 50),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -93,6 +93,9 @@ class Themepage extends StatelessWidget {
                       ],
                     ),
                     Switch(
+                      inactiveThumbColor: Colors.blue,
+                      inactiveTrackColor: Colors.blue[50],
+                      activeTrackColor: Colors.blue[100],
                       activeColor: themeModel.isDark
                           ? Colors.blueAccent
                           : Colors.blue[50],
@@ -110,7 +113,10 @@ class Themepage extends StatelessWidget {
                       ? const Color.fromARGB(255, 2, 18, 31)
                       : Colors.blue[50],
                   child: Padding(
-                    padding: const EdgeInsets.all(16.0),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 24,
+                    ),
                     child: Text(
                       "This card changes appearance based on selected theme.",
                       textAlign: TextAlign.center,
